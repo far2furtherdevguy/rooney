@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <title>Lastfall</title>
+</head>
+<body>
+  <canvas id="game"></canvas>
+  <div id="hud" hidden>
+    <div id="scope"></div><div id="compass"></div><div id="from"></div><div id="nums"></div><div id="killcard"></div><div id="cross"></div><div id="foe"><span></span><div class="bar"><i></i></div></div><div id="hitmark">✕</div><div id="hurt"></div>
+    <canvas id="map" width="300" height="300"></canvas>
+    <div id="stats"></div><div id="feed"></div><div id="msg"></div><div id="hint"></div>
+    <div id="vitals"><div id="team"></div><div class="bar armor"><i id="armor"></i></div><div class="bar"><i id="hp"></i></div><small id="hpn"></small></div>
+    <div id="weapon"></div>
+    <div id="progress"><i></i><span></span></div>
+  </div>
+  <div id="pads"></div>
+  <div id="ui"></div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

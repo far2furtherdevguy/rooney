@@ -1,0 +1,1 @@
+{ "appId": "com.lastfall.game", "appName": "Lastfall", "webDir": "dist", "server": { "androidScheme": "http" }, "plugins": { "SystemBars": { "insetsHandling": "disable", "hidden": true } } }
